@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Punto de Riesgo — Aprender porcentajes jugando</title>
+<style>
+:root{--bg:#101b2b;--panel:#1a2a40;--ink:#f4f6fa;--muted:#b9c5d3;--gold:#ffcf4a;--blue:#57aaf2;--green:#45c987;--red:#f16b70}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,Arial,sans-serif}
+.deck{max-width:1000px;margin:auto;padding:28px 22px 90px}.slide{min-height:75vh;padding:clamp(24px,5vw,58px);margin:25px 0;background:var(--panel);border:1px solid #34465c;border-radius:24px;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden}
+.kicker{color:var(--gold);font-weight:800;text-transform:uppercase;letter-spacing:.12em;font-size:.8rem}
+h1{font-size:clamp(2.7rem,8vw,5.6rem);line-height:1.02;margin:15px 0}h2{font-size:clamp(2rem,5vw,3.4rem);line-height:1.1;margin:12px 0 24px}h3{margin-bottom:5px;color:var(--gold)}p,li{color:var(--muted);font-size:clamp(1rem,2vw,1.2rem)}strong{color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin:20px 0}.card{background:#243750;border:1px solid #3b5069;border-radius:16px;padding:18px}.number{font-size:2.3rem;font-weight:900;color:var(--gold)}.formula{font-size:clamp(1.5rem,4vw,2.5rem);font-weight:800;color:var(--gold);padding:18px;background:#132238;border-radius:14px;text-align:center;margin:18px 0}.bar{height:18px;background:#33445b;border-radius:30px;overflow:hidden;margin:12px 0}.bar span{display:block;height:100%;background:var(--red)}.dots{display:flex;gap:12px;flex-wrap:wrap;margin:15px 0}.dot{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;color:#132238;font-weight:900}.white{background:#fff}.green{background:var(--green)}.red{background:var(--red)}.blue{background:var(--blue)}
+footer{position:fixed;bottom:0;left:0;right:0;background:#0b1421eF;padding:12px 20px;display:flex;justify-content:center;align-items:center;gap:14px;border-top:1px solid #33445b}button{background:var(--gold);color:#172234;border:0;border-radius:10px;padding:10px 18px;font-weight:800;cursor:pointer}.counter{color:var(--muted);min-width:85px;text-align:center}.hint{font-size:.9rem;color:var(--muted)}.slide-no{position:absolute;right:25px;top:20px;color:#71849a}
+@media print{body{background:white;color:#111}.slide{page-break-after:always;min-height:95vh;background:white;color:#111;border:1px solid #aaa}.slide p,.slide li{color:#333}footer{display:none}}
+</style>
+</head>
+<body>
+<main class="deck" id="deck">
+<section class="slide">
+<div class="kicker">Presentación educativa + videojuego</div>
+<h1>PUNTO<br>DE RIESGO</h1>
+<p style="font-size:1.5rem">Entender los porcentajes, la probabilidad y el azar a través de un desafío de puntería.</p>
+<div class="grid"><div class="card"><div class="number">%</div><strong>Porcentajes</strong><p>Una forma de expresar partes de un total.</p></div><div class="card"><div class="number">🎯</div><strong>Precisión</strong><p>Apuntar a objetivos mientras controlás el movimiento.</p></div><div class="card"><div class="number">?</div><strong>Riesgo</strong><p>Una probabilidad que se activa al disparar.</p></div></div>
+</section>
+<section class="slide">
+<div class="kicker">01 · Concepto básico</div><h2>¿Qué es un porcentaje?</h2>
+<p>La palabra porcentaje significa <strong>“por cada cien”</strong>. El símbolo % representa una cantidad comparada con 100 partes iguales.</p>
+<div class="formula">25% = 25 de cada 100</div>
+<div class="grid"><div class="card"><div class="number">1%</div><p>1 parte de 100.</p></div><div class="card"><div class="number">50%</div><p>50 partes de 100: la mitad.</p></div><div class="card"><div class="number">100%</div><p>100 partes de 100: el total.</p></div></div>
+</section>
+<section class="slide">
+<div class="kicker">02 · Cómo se representa</div><h2>Leer un porcentaje</h2>
+<p>Podemos imaginar una barra dividida en 100 partes. El porcentaje indica cuántas de esas partes estamos considerando.</p>
+<h3>Ejemplo: 35%</h3><div class="bar"><span style="width:35%"></span></div>
+<p>35% significa 35 de 100. No significa necesariamente 35 objetos: depende de cuál sea el total.</p>
+<div class="formula">35% = 35 ÷ 100 = 0,35</div>
+</section>
+<section class="slide">
+<div class="kicker">03 · Cálculo</div><h2>¿Cómo calcular un porcentaje?</h2>
+<p>Para calcular un porcentaje de una cantidad, convertimos el porcentaje en decimal y multiplicamos.</p>
+<div class="formula">Porcentaje ÷ 100 × cantidad</div>
+<div class="card"><h3>Ejemplo: 20% de 80</h3><p>20 ÷ 100 = 0,20</p><p>0,20 × 80 = <strong>16</strong></p><p>Entonces, el 20% de 80 es 16.</p></div>
+</section>
+<section class="slide">
+<div class="kicker">04 · Aumentos y disminuciones</div><h2>El porcentaje puede cambiar</h2>
+<p>Si sumamos o restamos puntos porcentuales, modificamos el valor del porcentaje.</p>
+<div class="grid"><div class="card"><h3>Aumento</h3><div class="number">10% → 15%</div><p>Subió 5 puntos porcentuales.</p></div><div class="card"><h3>Disminución</h3><div class="number">10% → 6%</div><p>Bajó 4 puntos porcentuales.</p></div></div>
+<p><strong>Atención:</strong> aumentar 5 puntos porcentuales no es lo mismo que aumentar un 5% relativo. Son operaciones distintas.</p>
+</section>
+<section class="slide">
+<div class="kicker">05 · Porcentaje y probabilidad</div><h2>¿Qué significa tener un 1% de probabilidad?</h2>
+<p>Una probabilidad del 1% equivale a 1 posibilidad favorable cada 100 resultados igualmente probables, en un modelo ideal.</p>
+<div class="grid"><div class="card"><div class="number">1%</div><p>Muy poco probable, pero posible.</p></div><div class="card"><div class="number">50%</div><p>Una posibilidad entre dos, en el modelo ideal.</p></div><div class="card"><div class="number">100%</div><p>Seguro: ocurre necesariamente en ese modelo.</p></div></div>
+<p>Un resultado con 1% puede ocurrir en el primer intento. “Poco probable” no significa “imposible”.</p>
+</section>
+<section class="slide">
+<div class="kicker">06 · El juego</div><h2>¿Cómo funciona Punto de Riesgo?</h2>
+<div class="grid"><div class="card"><div class="dots"><span class="dot white">+1</span></div><strong>Blanco</strong><p>Sumás un punto. Aparecen nuevos objetivos blancos con frecuencia.</p></div><div class="card"><div class="dots"><span class="dot green">−</span></div><strong>Verde</strong><p>Reduce el porcentaje de riesgo.</p></div><div class="card"><div class="dots"><span class="dot red">+</span></div><strong>Rojo</strong><p>Aumenta el porcentaje de riesgo.</p></div><div class="card"><div class="dots"><span class="dot blue">★</span></div><strong>Azul</strong><p>Da un poder temporal: tiro grande, rebote, triple, flecha espejo o el combo (muy raro).</p></div></div>
+<p>La flecha se impulsa con WASD. La aceleración y el giro son progresivos, con inercia y derrape. ESPACIO dispara proyectiles visibles. El riesgo sube más despacio y los puntos verdes lo reducen mucho más.</p>
+</section>
+<section class="slide">
+<div class="kicker">07 · El riesgo en el juego</div><h2>El movimiento acumula riesgo; el disparo lo activa</h2>
+<p>Mientras la flecha se desplaza, el porcentaje sube. Pero moverse no provoca la muerte. La comprobación sucede al disparar.</p>
+<div class="formula">Probabilidad de morir = riesgo acumulado</div>
+<div class="grid"><div class="card"><div class="number">1%</div><p>Al disparar, hay 1% de probabilidad de morir.</p></div><div class="card"><div class="number">40%</div><p>Al disparar, hay 40% de probabilidad de morir.</p></div><div class="card"><div class="number">100%</div><p>Al disparar, la muerte es segura.</p></div></div>
+<p>El juego separa dos momentos: <strong>acumular riesgo</strong> al moverse y <strong>ponerlo a prueba</strong> al disparar. Por eso, con 100% de riesgo podés seguir moviéndote; el peligro se activa cuando disparás.</p>
+</section>
+<section class="slide">
+<div class="kicker">08 · Estrategia y aprendizaje</div><h2>¿Qué conviene hacer?</h2>
+<ul><li>Apuntar a los puntos blancos para conseguir la mayor puntuación.</li><li>Evitar movimientos innecesarios: cada desplazamiento suma riesgo.</li><li>Buscar puntos verdes para reducir el riesgo.</li><li>Evaluar cuándo vale la pena disparar.</li><li>Usar los poderes azules: agrandar el tiro, rebotar en paredes, disparar triple, sumar una flecha espejo o conseguir el combo total (muy raro).</li></ul>
+<p>El desafío consiste en equilibrar velocidad, precisión y riesgo.</p>
+</section>
+<section class="slide">
+<div class="kicker">09 · Para pensar</div><h2>Preguntas de repaso</h2>
+<ol><li>¿Qué representa el 25%?</li><li>¿Cuánto es el 10% de 250?</li><li>¿Un 1% de probabilidad significa que algo no puede ocurrir?</li><li>En el juego, ¿qué acción hace subir el riesgo?</li><li>¿En qué momento se activa la posibilidad de morir?</li></ol>
+<div class="card"><h3>Respuestas</h3><p>1. 25 de cada 100. 2. 25. 3. No, es poco probable pero posible. 4. El movimiento. 5. Al disparar.</p></div>
+</section>
+<section class="slide">
+<div class="kicker">Cierre</div><h2>Los porcentajes están en todas partes</h2>
+<p>Sirven para comparar cantidades, describir cambios y expresar probabilidades. En Punto de Riesgo, cada decisión permite experimentar cómo se acumula y cómo se interpreta el riesgo.</p>
+<div class="formula">Comprender el porcentaje ayuda a tomar decisiones.</div>
+<p class="hint">Fin de la presentación · Punto de Riesgo</p><div class="card"><h3>Para jugar</h3><p>El videojuego se ejecuta en Python con Pygame como archivo separado. La presentación web explica sus reglas; no puede ejecutar directamente el programa de Python/Pygame dentro del navegador.</p></div>
+</section>
+</main>
+<footer><button id="prev">← Anterior</button><span class="counter" id="counter">1 / 10</span><button id="next">Siguiente →</button><button onclick="window.print()">Imprimir</button></footer>
+<script>
+const slides=[...document.querySelectorAll('.slide')];let current=0;
+function show(n){current=Math.max(0,Math.min(slides.length-1,n));slides.forEach((s,i)=>s.style.display=i===current?'flex':'none');document.getElementById('counter').textContent=(current+1)+' / '+slides.length;document.getElementById('prev').disabled=current===0;document.getElementById('next').disabled=current===slides.length-1}
+document.getElementById('prev').onclick=()=>show(current-1);document.getElementById('next').onclick=()=>show(current+1);
+document.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key===' '){e.preventDefault();show(current+1)}if(e.key==='ArrowLeft')show(current-1)});
+show(0);
+</script>
+</body></html>
